@@ -116,6 +116,22 @@ nebula-quest/
 - **渲染**: Canvas 2D API
 - **测试**: Playwright (E2E)
 
+## 部署
+
+### 启用 GitHub Pages
+
+1. 进入仓库 Settings → Pages
+2. Source 选择 "GitHub Actions"
+3. 保存后，重新运行 workflow 或推送新提交
+
+或者使用 `gh-pages` 分支部署：
+1. 进入仓库 Settings → Pages  
+2. Source 选择 "Deploy from a branch"
+3. Branch 选择 "gh-pages" / "(root)"
+4. 保存
+
+部署成功后，游戏将在 https://xiaoxielnino.github.io/nebula-quest/ 可访问。
+
 ## 开发
 
 详细的开发指南请参阅 [DEVELOPMENT.md](./DEVELOPMENT.md)
